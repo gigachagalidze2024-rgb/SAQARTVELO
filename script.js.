@@ -1,0 +1,16 @@
+
+console.log("საქართველო ჩაიტვირთა!");
+
+function searchItems() {
+  const search = document.getElementById("search");
+  const cards = document.querySelectorAll(".listing");
+
+  if (!search) return;
+
+  const value = search.value.toLowerCase();
+
+  cards.forEach(card => {
+    const text = card.textContent.toLowerCase();
+    card.style.display = text.includes(value) ? "block" : "none";
+  });
+}
